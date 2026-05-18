@@ -1,0 +1,9 @@
+---
+- name: DevOps lab local checks
+  hosts: local
+  gather_facts: false
+
+  tasks:
+    - name: Show project message
+      ansible.builtin.debug:
+        msg: "Test Folder DevOps Lab is ready for automation practice."

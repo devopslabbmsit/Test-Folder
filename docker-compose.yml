@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: test-folder-devops
+    environment:
+      APP_NAME: Test Folder DevOps Lab
+      PORT: 8000
+    ports:
+      - "8000:8000"
